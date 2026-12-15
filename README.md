@@ -17,9 +17,10 @@ scripts/fig1a_fig2a_s8_volcano.py        protein and steroid volcano plots + PLS
 scripts/final_model_table3_s13_s14_s21.py  diagnostic models (both cohorts), net benefit, calibration, final model
 scripts/panel_cv.py                      the same models with sensitivity adjustment schemes and SNCA-excluded models
 scripts/snca_exclusion_s22.py            AUC differences with and without SNCA
+scripts/elisa_single_markers_s20.py      single ELISA markers and the three-protein panel: bootstrap, CV, comparison
 scripts/nested_cv.py                     fully nested cross-validation
 scripts/nf_subset_analysis.py            restricted cohort: proteome, plasma-detectable candidates, PLS-DA, steroids
-scripts/functional_vs_nonfunctional_limma.py   proteome by hormonal status of ACC
+scripts/functional_status_limma.R       limma (R): proteome by hormonal status of ACC (subgroup vs matched NFA with pair block)
 scripts/marker_level_tests.py            three-group, stage and tumour-size tests of the nine markers
 scripts/figure4.py, figureS6.py, figures_3_5_S5.py, figS4_elisa.py, figS7_pca.py   figures
 scripts/antihypertensive_sensitivity.py  antihypertensive medication
@@ -50,8 +51,8 @@ data/README.md                           description of the (non-public) input f
 | Supplemental Table S10, Supplemental Figure S1 | `nested_cv.py` (fully nested) and `panel_cv.py` (panel-conditional) |
 | Supplemental Table S12, Supplemental Figure S2 | `tcga_combination_survival.py` |
 | Supplemental Table S17, Supplemental Figure S3 | `diablo_01_tune.R` → `diablo_02_figures.R` |
-| Supplemental Tables S19–S20, Supplemental Figure S4 | notebook §6, `figS4_elisa.py` |
-| Supplemental Table S21 | `functional_vs_nonfunctional_limma.py` |
+| Supplemental Tables S19–S20, Supplemental Figure S4 | notebook §6 (S19; S20 cutoffs, sensitivity, specificity), `elisa_single_markers_s20.py` (S20 bootstrap, cross-validated AUC, P), `figS4_elisa.py` |
+| Supplemental Table S21 | `limma_proteins.R` (full cohort, for the concordance check) → `functional_status_limma.R` |
 | Supplemental Table S25, Supplemental Figure S6 | `marker_level_tests.py`, `figureS6.py` |
 | Supplemental Table S26 | `antihypertensive_sensitivity.py` |
 | Supplemental Table S27 | `panel_cv.py` → `snca_exclusion_s22.py` |

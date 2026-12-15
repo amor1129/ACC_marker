@@ -3,7 +3,7 @@
 Same layout and style as notebook ACC_final.ipynb cell 126. Changes: (1) boxplots use log2(x + 1) for all
 104 participants (cell 126 used log2(x) and dropped zero readings, 7 SNCA values); (2) y-axis label.
 Single-marker ROC curves and P values (Mann-Whitney) are rank-based and unchanged.
-Panel D is drawn twice:  _log2panel = 3-protein logistic model on log2(x + 1) inputs, as in all diagnostic models
+Panel (d) is drawn twice:  _log2panel = 3-protein logistic model on log2(x + 1) inputs, as in all diagnostic models
                           (in-sample AUC 0.922; this is the published Supplemental Figure S4);
                           _rawpanel = the same model on raw ng/mL (as in the original notebook cell 114, 0.921; superseded).
 Manuscript item: Supplemental Figure S4 (ELISA confirmation): FigS4_ELISA_log2panel.tiff.
@@ -72,7 +72,7 @@ for vname, pscore in variants.items():
         ax.set_ylabel('log2(ng/mL + 1)', fontsize=FS_LABEL)
         ax.set_title(name, fontsize=FS_TITLE, fontweight='bold', color=color, pad=12)
         ax.set_xlim(-0.6, 1.6); ax.set_ylim(y_min - (y_max - y_min) * 0.1, y_line + (y_max - y_min) * 0.2)
-        ax.text(-0.16 if i == 0 else -0.16, 1.14, 'ABC'[i], transform=ax.transAxes, fontsize=FS_TITLE, fontweight='bold')
+        ax.text(-0.16 if i == 0 else -0.16, 1.14, 'abc'[i], transform=ax.transAxes, fontsize=FS_TITLE, fontweight='bold')
     ax_roc = fig.add_subplot(gs_bottom[0, :2])
     for k, c, lw, ls, lab in [('Panel', C_PANEL, 2.0, '--', 'Panel in-sample'), ('SNCA', C_SNCA, 2.5, '-', 'SNCA'),
                               ('FAP', C_FAP, 2.5, '-', 'FAP'), ('S100A12', C_S100, 2.5, '-', 'S100A12')]:
@@ -83,7 +83,7 @@ for vname, pscore in variants.items():
     ax_roc.set_xlim(0, 1); ax_roc.set_ylim(0, 1)
     for a in (ax_roc.xaxis, ax_roc.yaxis):
         a.set_major_locator(MultipleLocator(0.2)); a.set_minor_locator(MultipleLocator(0.05))
-    ax_roc.text(-0.09, 1.08, 'D', transform=ax_roc.transAxes, fontsize=FS_TITLE, fontweight='bold')
+    ax_roc.text(-0.09, 1.08, 'd', transform=ax_roc.transAxes, fontsize=FS_TITLE, fontweight='bold')
     fig.subplots_adjust(top=0.90, bottom=0.08, left=0.06, right=0.96)
     fig.savefig(HERE / f'FigS4_ELISA_{vname}.tiff', dpi=600, bbox_inches='tight', pil_kwargs={'compression': 'tiff_lzw'})
     fig.savefig(HERE / f'FigS4_ELISA_{vname}_preview.png', dpi=60, bbox_inches='tight')
